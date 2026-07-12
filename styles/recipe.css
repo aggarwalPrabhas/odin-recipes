@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Caveat", "Poppins", sans-serif;
+}
+
+a {
+  font-size: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 50px;
+  margin-bottom: 65px;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 38px;
+}
+
+p,
+li {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+p {
+  text-align: center;
+}
+
+p,
+ul,
+ol {
+  margin-bottom: 54px;
+}
+
+.list {
+  text-align: center;
+  /* list-style-position: inside; */
+}
